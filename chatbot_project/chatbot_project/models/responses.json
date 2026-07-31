@@ -1,0 +1,152 @@
+{
+  "greeting": [
+    "Hello! I'm the Student Portal Assistant. How can I help you today?",
+    "Hi there! Ask me about exams, fees, timetable, library, hostel, or IT support.",
+    "Hey! What would you like help with today?"
+  ],
+  "goodbye": [
+    "Goodbye! Feel free to come back if you have more questions.",
+    "Take care! Good luck with your studies.",
+    "Bye! Reach out anytime you need help with the portal."
+  ],
+  "thanks": [
+    "You're welcome! Let me know if you need anything else.",
+    "Happy to help!",
+    "Anytime! Good luck with your studies."
+  ],
+  "login_issue": [
+    "You can reset your password by clicking 'Forgot Password' on the login page and following the email instructions.",
+    "If your account is locked, please wait 30 minutes or contact IT Support to unlock it manually.",
+    "Password resets are done via the 'Forgot Password' link on the portal login screen using your registered email."
+  ],
+  "exam_schedule": [
+    "Your exam timetable is available under 'Academics > Exam Schedule' on the portal.",
+    "Exam schedules are usually released two weeks before the exam period. Check the Academics tab.",
+    "You can view exam dates, times, and venues under the Exam Schedule section in your student dashboard."
+  ],
+  "fees_payment": [
+    "You can pay tuition fees online under 'Finance > Make Payment' using card, FPX, or bank transfer.",
+    "Your outstanding balance and fee statement are available under the Finance tab on your dashboard.",
+    "Installment plans may be available; please check the Finance section or contact the Bursary office for eligibility."
+  ],
+  "timetable": [
+    "Your class timetable is available under 'Academics > My Timetable' on the portal.",
+    "You can download your semester timetable as a PDF from the Academics section.",
+    "Lecture halls and class timings are listed next to each subject in your timetable page."
+  ],
+  "library_services": [
+    "The library is open Monday to Friday, 8am to 9pm, and Saturday 9am to 5pm.",
+    "You can renew borrowed books online under 'Library Services > My Loans' before the due date.",
+    "Study rooms can be reserved through the Library Services page up to 3 days in advance."
+  ],
+  "hostel_accommodation": [
+    "You can apply for hostel accommodation under 'Student Services > Hostel Application'.",
+    "Hostel fees and available room types are listed on the Hostel Application page.",
+    "Maintenance issues can be reported via 'Student Services > Hostel > Report Issue'."
+  ],
+  "it_support": [
+    "For technical issues, please submit a ticket under 'Help Desk > IT Support' or email itsupport@university.edu.",
+    "Campus WiFi setup guides are available on the IT Support page under 'Network Access'.",
+    "If the portal is slow or showing errors, try clearing your browser cache or contact IT Support for assistance."
+  ],
+  "grades_results": [
+    "Your grades and transcript are available under 'Academics > My Results' once released.",
+    "GPA is calculated automatically and shown on your Results page after each semester.",
+    "If you'd like a remark, submit a request under 'Academics > Result Appeal' within the given deadline."
+  ],
+  "course_registration": [
+    "Course registration is done under 'Academics > Course Registration' during the registration period.",
+    "You can add or drop subjects during the official Add/Drop period shown on the academic calendar.",
+    "Registered subjects and credit hours can be viewed under 'Academics > My Courses'."
+  ],
+  "accreditation": [
+    "Yes, UNITAR's programmes are accredited by the Malaysian Qualifications Agency (MQA).",
+    "All UNITAR programmes hold MQA accreditation.",
+    "UNITAR is accredited by MQA, Malaysia's national quality assurance body for higher education."
+  ],
+  "application_intake": [
+    "Applications are open throughout the year, with main intakes in January, May and September.",
+    "You can apply anytime, though the main intake periods are January, May, and September.",
+    "UNITAR accepts applications year-round, with the primary intakes running in January, May, and September."
+  ],
+  "online_programmes": [
+    "Yes, UNITAR is the first Virtual University in Southeast Asia and offers a wide range of fully online programmes.",
+    "UNITAR offers many fully online programmes; you can check the full list on the programmes page.",
+    "As Southeast Asia's first Virtual University, UNITAR has an extensive range of online study options."
+  ],
+  "employability_rate": [
+    "UNITAR maintains a 98% employability rate among its graduates.",
+    "UNITAR graduates have a 98% employability rate and the university was named an 'Employer's Top Choice' by Talentbank in 2021.",
+    "98% of UNITAR graduates are employed, reflecting the university's strong industry connections."
+  ],
+  "ownership_status": [
+    "UNITAR International University is a Private Higher Education Institution owned and managed by Ekuiti Nasional Berhad (EKUINAS).",
+    "UNITAR is a private university, owned and managed by EKUINAS.",
+    "UNITAR is privately owned and operated under Ekuiti Nasional Berhad (EKUINAS)."
+  ],
+  "campus_accommodation": [
+    "Yes, hostel accommodation is available. For the Main Campus in Kelana Jaya, the closest hostel is at Evolve @ Ara Damansara.",
+    "Hostel accommodation exists near the Main Campus; for Regional Centres, please contact the respective centre for accommodation details.",
+    "The Main Campus in Kelana Jaya has nearby hostel accommodation at Evolve @ Ara Damansara. Regional Centre students should contact their centre directly."
+  ],
+  "public_transport_access": [
+    "There are buses and light rail (LRT) stops within short walking distance from the Main Campus in Kelana Jaya.",
+    "The Main Campus is easily accessible by public transport, with bus and LRT stops nearby.",
+    "You can reach the Kelana Jaya Main Campus by bus or LRT, as several stops are within walking distance."
+  ],
+  "financial_aid": [
+    "Yes, UNITAR is supported by Zakat and offers financial aid such as the I-Future Scholarship (up to 100%), Sports Scholarship, Talent Scholarship, Leadership Scholarship, and Zero-Fee Bursary.",
+    "UNITAR provides several financial aid options including Zakat support, the I-Future Scholarship, and various bursaries and scholarships.",
+    "Financial aid at UNITAR includes Zakat assistance and scholarships like I-Future, Sports, Talent, and Leadership Scholarships."
+  ],
+  "entry_requirements_alternative": [
+    "If you have fewer than 3 credits in SPM, you can start with UNITAR's certificate programmes (terms and conditions apply).",
+    "Students with limited SPM credits can begin their studies through a certificate programme pathway at UNITAR.",
+    "UNITAR offers certificate programmes as an entry pathway for students with fewer than 3 SPM credits."
+  ],
+  "disability_support": [
+    "Yes, UNITAR welcomes all students. For more on OKU accessibility, please email enquiries@unitar.my.",
+    "UNITAR supports OKU students; reach out to enquiries@unitar.my for details on accessibility and facilities.",
+    "UNITAR is inclusive of OKU students - contact enquiries@unitar.my to find out more about the support available."
+  ],
+  "industry_partners": [
+    "UNITAR has industry partnerships with over 120 MNCs and GLCs across various industries.",
+    "UNITAR collaborates with more than 120 multinational and government-linked companies to offer students industry exposure.",
+    "With partnerships spanning over 120 MNCs and GLCs, UNITAR works to give students strong industry exposure."
+  ],
+  "course_syllabus": [
+    "The course syllabus can be found on the course page in the student portal.",
+    "You can view your syllabus by opening the relevant course page on the portal.",
+    "Course syllabi are posted on each course's page within the student portal."
+  ],
+  "academic_advising": [
+    "You can contact academic advising via email at advising@university.edu or by calling (123) 456-7890.",
+    "Academic advising can be reached by email or phone; contact details are listed on the Student Services page.",
+    "Reach out to academic advising at advising@university.edu or call (123) 456-7890 for guidance."
+  ],
+  "health_center": [
+    "The student health center is located in Building A, Room 101.",
+    "You can find the student health center in Building A, Room 101.",
+    "For medical assistance on campus, visit the student health center at Building A, Room 101."
+  ],
+  "student_complaint": [
+    "If you have a complaint, please contact the student affairs office or submit a complaint form on the university website.",
+    "Complaints can be directed to the student affairs office or filed using the complaint form on the university site.",
+    "You can raise a complaint with the student affairs office, or submit it via the online complaint form."
+  ],
+  "tutoring_services": [
+    "Yes, tutoring services are available in the Learning Center, and you can schedule an appointment online.",
+    "The Learning Center offers tutoring services; appointments can be booked online.",
+    "You can access tutoring through the Learning Center by scheduling an appointment online."
+  ],
+  "academic_integrity": [
+    "The academic integrity policy can be found in the student handbook available on the university website.",
+    "You can review the full academic integrity policy in the student handbook on the university's website.",
+    "Academic integrity guidelines, including rules on plagiarism and misconduct, are detailed in the student handbook."
+  ],
+  "fallback": [
+    "I'm not sure I understand. Could you rephrase your question?",
+    "Sorry, I didn't quite get that. You can ask me about exams, fees, timetable, library, hostel, IT support, or grades.",
+    "I'm still learning! Try asking about a specific portal topic like fees, exams, or login issues."
+  ]
+}

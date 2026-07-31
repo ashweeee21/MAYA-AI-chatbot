@@ -1,0 +1,690 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "hey there",
+        "is anyone there",
+        "hello portal",
+        "hi assistant",
+        "greetings",
+        "yo",
+        "hi there",
+        "good evening",
+        "morning",
+        "hiya",
+        "hello there",
+        "hey portal assistant",
+        "can you help me",
+        "good day",
+        "hi how are you",
+        "hello i need help",
+        "hey i have a question",
+        "hi i need some help",
+        "hello can you assist me",
+        "howdy"
+      ],
+      "responses": [
+        "Hello! I'm the Student Portal Assistant. How can I help you today?",
+        "Hi there! Ask me about exams, fees, timetable, library, hostel, or IT support.",
+        "Hey! What would you like help with today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "thanks bye",
+        "that's all",
+        "no more questions",
+        "exit",
+        "quit",
+        "close chat",
+        "see ya",
+        "talk to you later",
+        "done for now",
+        "i'm done",
+        "that will be all thanks",
+        "ok bye",
+        "end chat",
+        "i have no more questions",
+        "goodbye for now",
+        "catch you later",
+        "alright bye",
+        "that's everything thanks",
+        "ending the conversation now"
+      ],
+      "responses": [
+        "Goodbye! Feel free to come back if you have more questions.",
+        "Take care! Good luck with your studies.",
+        "Bye! Reach out anytime you need help with the portal."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thanks a lot",
+        "appreciate it",
+        "thank you so much",
+        "thanks for the help",
+        "great, thanks",
+        "ok thank you",
+        "much appreciated",
+        "thank you very much",
+        "thanks that helped",
+        "cheers thanks",
+        "really appreciate the help",
+        "thanks so much for your help",
+        "great that answers my question",
+        "perfect thank you",
+        "thanks that's helpful",
+        "awesome thanks",
+        "you're a great help thanks"
+      ],
+      "responses": [
+        "You're welcome! Let me know if you need anything else.",
+        "Happy to help!",
+        "Anytime! Good luck with your studies."
+      ]
+    },
+    {
+      "tag": "login_issue",
+      "patterns": [
+        "I can't log into the portal",
+        "forgot my password",
+        "reset my password",
+        "login is not working",
+        "how do I reset my student account password",
+        "my account is locked",
+        "I'm locked out of my account",
+        "the portal won't accept my password",
+        "how to change portal password",
+        "I forgot my username",
+        "unable to sign in",
+        "password reset link not working",
+        "account locked after failed attempts",
+        "how do I recover my account",
+        "portal says invalid credentials",
+        "how long is my account locked for",
+        "I never received the password reset email",
+        "two factor authentication not working",
+        "how do I unlock my student account",
+        "my password expired",
+        "how to set a new portal password",
+        "cannot log in with correct password",
+        "student ID login not working",
+        "portal keeps rejecting my login"
+      ],
+      "responses": [
+        "You can reset your password by clicking 'Forgot Password' on the login page and following the email instructions.",
+        "If your account is locked, please wait 30 minutes or contact IT Support to unlock it manually.",
+        "Password resets are done via the 'Forgot Password' link on the portal login screen using your registered email."
+      ]
+    },
+    {
+      "tag": "exam_schedule",
+      "patterns": [
+        "when is my exam",
+        "where can I find the exam timetable",
+        "exam schedule for this semester",
+        "what time is my final exam",
+        "how do I check my exam dates",
+        "exam timetable release date",
+        "when will exams start",
+        "final exam schedule",
+        "midterm exam dates",
+        "is there an exam clash",
+        "exam venue information",
+        "where is my exam hall",
+        "when do finals begin",
+        "how do I know my exam seat number",
+        "exam postponed notification",
+        "can I request a special exam sitting",
+        "what documents do I need to bring to the exam",
+        "exam supplementary sitting dates",
+        "how to apply for deferred exam",
+        "exam results release after final exam",
+        "exam duration for each subject",
+        "list of subjects with exams this semester"
+      ],
+      "responses": [
+        "Your exam timetable is available under 'Academics > Exam Schedule' on the portal.",
+        "Exam schedules are usually released two weeks before the exam period. Check the Academics tab.",
+        "You can view exam dates, times, and venues under the Exam Schedule section in your student dashboard."
+      ]
+    },
+    {
+      "tag": "fees_payment",
+      "patterns": [
+        "how do I pay my tuition fees",
+        "what is my outstanding balance",
+        "fee payment methods",
+        "when is the fee payment deadline",
+        "can I pay fees in installments",
+        "how to get a fee receipt",
+        "late payment penalty",
+        "check my fee statement",
+        "how much do I owe the university",
+        "online payment for tuition",
+        "fee payment not reflected",
+        "scholarship deduction from fees",
+        "how to request a fee waiver",
+        "sibling discount on tuition fees",
+        "can I pay fees using a loan",
+        "PTPTN loan disbursement status",
+        "how do I get an official fee invoice",
+        "late fee charges explanation",
+        "refund process for overpaid fees",
+        "does the portal accept credit card payment",
+        "fee payment confirmation email not received",
+        "how to check semester fee breakdown"
+      ],
+      "responses": [
+        "You can pay tuition fees online under 'Finance > Make Payment' using card, FPX, or bank transfer.",
+        "Your outstanding balance and fee statement are available under the Finance tab on your dashboard.",
+        "Installment plans may be available; please check the Finance section or contact the Bursary office for eligibility."
+      ]
+    },
+    {
+      "tag": "timetable",
+      "patterns": [
+        "where is my class timetable",
+        "what classes do I have today",
+        "how do I check my class schedule",
+        "when is my next lecture",
+        "class timetable for this semester",
+        "how to download my timetable",
+        "has my timetable changed",
+        "clash in my class schedule",
+        "what time does my class start",
+        "lecture hall location",
+        "how do I sync my timetable to google calendar",
+        "timetable not updated yet",
+        "what day is my tutorial class",
+        "how many classes do I have this week",
+        "class schedule for next semester",
+        "timetable clash between two subjects",
+        "where can I see my lab session timing",
+        "printable version of my timetable",
+        "who is the lecturer for this subject",
+        "room number for my lecture"
+      ],
+      "responses": [
+        "Your class timetable is available under 'Academics > My Timetable' on the portal.",
+        "You can download your semester timetable as a PDF from the Academics section.",
+        "Lecture halls and class timings are listed next to each subject in your timetable page."
+      ]
+    },
+    {
+      "tag": "library_services",
+      "patterns": [
+        "what are the library opening hours",
+        "how do I renew a library book",
+        "library fine for late return",
+        "how to reserve a study room",
+        "can I access e-books online",
+        "library card replacement",
+        "how many books can I borrow",
+        "library closing time today",
+        "how to search for a book in the library catalog",
+        "overdue book fine amount",
+        "does the library open on public holidays",
+        "how to extend book loan period",
+        "lost my library card what do I do",
+        "how to access journal databases online",
+        "can I print documents in the library",
+        "borrowing limit for postgraduate students",
+        "how to book a group discussion room",
+        "library silent study area hours",
+        "interlibrary loan request process"
+      ],
+      "responses": [
+        "The library is open Monday to Friday, 8am to 9pm, and Saturday 9am to 5pm.",
+        "You can renew borrowed books online under 'Library Services > My Loans' before the due date.",
+        "Study rooms can be reserved through the Library Services page up to 3 days in advance."
+      ]
+    },
+    {
+      "tag": "hostel_accommodation",
+      "patterns": [
+        "how do I apply for hostel accommodation",
+        "hostel fee amount",
+        "when is the hostel application deadline",
+        "can I change my hostel room",
+        "hostel check-in date",
+        "is hostel available for new students",
+        "hostel facilities available",
+        "how to report a maintenance issue in hostel",
+        "hostel curfew rules",
+        "roommate change request",
+        "how to cancel my hostel booking",
+        "hostel payment due date",
+        "is aircon included in hostel room",
+        "hostel visitor policy",
+        "how many students share a hostel room",
+        "laundry facilities in hostel",
+        "hostel wifi not working",
+        "hostel check out procedure",
+        "distance from hostel to campus",
+        "hostel refund policy for early move out"
+      ],
+      "responses": [
+        "You can apply for hostel accommodation under 'Student Services > Hostel Application'.",
+        "Hostel fees and available room types are listed on the Hostel Application page.",
+        "Maintenance issues can be reported via 'Student Services > Hostel > Report Issue'."
+      ]
+    },
+    {
+      "tag": "it_support",
+      "patterns": [
+        "wifi is not working on campus",
+        "how do I connect to campus wifi",
+        "portal is very slow",
+        "I'm getting an error on the student portal",
+        "how do I contact IT support",
+        "email account not working",
+        "printer not working in the lab",
+        "software installation help",
+        "portal keeps logging me out",
+        "how to report a technical issue",
+        "how do I connect my laptop to eduroam",
+        "student email storage full",
+        "microsoft office license for students",
+        "vpn setup for remote access",
+        "computer lab hours",
+        "how to reset my email password",
+        "portal not loading on mobile browser",
+        "error 404 on student portal",
+        "how to request new lab equipment",
+        "screen sharing not working in online class"
+      ],
+      "responses": [
+        "For technical issues, please submit a ticket under 'Help Desk > IT Support' or email itsupport@university.edu.",
+        "Campus WiFi setup guides are available on the IT Support page under 'Network Access'.",
+        "If the portal is slow or showing errors, try clearing your browser cache or contact IT Support for assistance."
+      ]
+    },
+    {
+      "tag": "grades_results",
+      "patterns": [
+        "how do I check my exam results",
+        "when will my grades be released",
+        "where can I view my transcript",
+        "how to calculate my GPA",
+        "result appeal process",
+        "how to request a remark",
+        "final grade not showing",
+        "how do I download my transcript",
+        "semester GPA calculation",
+        "result release date",
+        "how to calculate CGPA",
+        "my transcript has a wrong grade",
+        "how to apply for graduation with honours",
+        "grade appeal deadline",
+        "when will I receive my degree certificate",
+        "academic probation meaning",
+        "how do I get an official transcript letter",
+        "result verification letter request",
+        "how to view grade for a specific subject",
+        "dean's list requirement"
+      ],
+      "responses": [
+        "Your grades and transcript are available under 'Academics > My Results' once released.",
+        "GPA is calculated automatically and shown on your Results page after each semester.",
+        "If you'd like a remark, submit a request under 'Academics > Result Appeal' within the given deadline."
+      ]
+    },
+    {
+      "tag": "course_registration",
+      "patterns": [
+        "how do I register for courses",
+        "course registration deadline",
+        "can I add or drop a subject",
+        "how to register for electives",
+        "registration is not working",
+        "prerequisite not met for course",
+        "how many credit hours can I take",
+        "course registration confirmation",
+        "how to check registered subjects",
+        "add drop period dates",
+        "how do I register for a repeat subject",
+        "minimum credit hours per semester",
+        "course full cannot register",
+        "how to join the waitlist for a course",
+        "registration blocked due to unpaid fees",
+        "how to swap a course section",
+        "elective course options available",
+        "maximum credit hours allowed",
+        "how to withdraw from a course",
+        "late registration penalty"
+      ],
+      "responses": [
+        "Course registration is done under 'Academics > Course Registration' during the registration period.",
+        "You can add or drop subjects during the official Add/Drop period shown on the academic calendar.",
+        "Registered subjects and credit hours can be viewed under 'Academics > My Courses'."
+      ]
+    },
+    {
+      "tag": "accreditation",
+      "patterns": [
+        "are unitar programmes accredited",
+        "is unitar accredited by mqa",
+        "is unitar recognised",
+        "are unitar degrees recognized",
+        "is unitar qualification valid",
+        "does mqa accredit unitar courses",
+        "are unitar diplomas government recognized",
+        "is unitar a recognised university",
+        "how do i know if unitar is accredited",
+        "unitar accreditation status",
+        "is my unitar degree legit"
+      ],
+      "responses": [
+        "Yes, UNITAR's programmes are accredited by the Malaysian Qualifications Agency (MQA).",
+        "All UNITAR programmes hold MQA accreditation.",
+        "UNITAR is accredited by MQA, Malaysia's national quality assurance body for higher education."
+      ]
+    },
+    {
+      "tag": "application_intake",
+      "patterns": [
+        "when can i apply to unitar",
+        "what are the intake dates",
+        "when do enrollments open",
+        "how often does unitar have intakes",
+        "unitar intake months",
+        "when is the next intake",
+        "can i apply anytime",
+        "unitar application period",
+        "when should i submit my application",
+        "unitar enrollment schedule",
+        "what months does unitar accept new students"
+      ],
+      "responses": [
+        "Applications are open throughout the year, with main intakes in January, May and September.",
+        "You can apply anytime, though the main intake periods are January, May, and September.",
+        "UNITAR accepts applications year-round, with the primary intakes running in January, May, and September."
+      ]
+    },
+    {
+      "tag": "online_programmes",
+      "patterns": [
+        "does unitar have online programmes",
+        "can i study fully online at unitar",
+        "what online degrees does unitar offer",
+        "is unitar a virtual university",
+        "does unitar offer distance learning",
+        "list of unitar online courses",
+        "can i complete my degree online",
+        "unitar online learning options",
+        "where can i see the full programme list",
+        "fully online study options",
+        "which programmes are conducted fully online"
+      ],
+      "responses": [
+        "Yes, UNITAR is the first Virtual University in Southeast Asia and offers a wide range of fully online programmes.",
+        "UNITAR offers many fully online programmes; you can check the full list on the programmes page.",
+        "As Southeast Asia's first Virtual University, UNITAR has an extensive range of online study options."
+      ]
+    },
+    {
+      "tag": "employability_rate",
+      "patterns": [
+        "what is unitar's employability rate",
+        "how many unitar graduates get jobs",
+        "is unitar good for job prospects",
+        "unitar graduate employment rate",
+        "do unitar students get hired easily",
+        "unitar employability rating",
+        "how employable are unitar graduates"
+      ],
+      "responses": [
+        "UNITAR maintains a 98% employability rate among its graduates.",
+        "UNITAR graduates have a 98% employability rate and the university was named an 'Employer's Top Choice' by Talentbank in 2021.",
+        "98% of UNITAR graduates are employed, reflecting the university's strong industry connections."
+      ]
+    },
+    {
+      "tag": "ownership_status",
+      "patterns": [
+        "is unitar private or government",
+        "who owns unitar",
+        "is unitar a government university",
+        "is unitar a private institution",
+        "who manages unitar",
+        "unitar ownership",
+        "is unitar public or private university"
+      ],
+      "responses": [
+        "UNITAR International University is a Private Higher Education Institution owned and managed by Ekuiti Nasional Berhad (EKUINAS).",
+        "UNITAR is a private university, owned and managed by EKUINAS.",
+        "UNITAR is privately owned and operated under Ekuiti Nasional Berhad (EKUINAS)."
+      ]
+    },
+    {
+      "tag": "campus_accommodation",
+      "patterns": [
+        "does unitar have hostel accommodation",
+        "is there student housing at the main campus",
+        "where can i stay near unitar main campus",
+        "hostel near unitar kelana jaya",
+        "accommodation options at unitar",
+        "does unitar provide dormitories",
+        "is there hostel at unitar regional centres",
+        "hostel availability for new applicants"
+      ],
+      "responses": [
+        "Yes, hostel accommodation is available. For the Main Campus in Kelana Jaya, the closest hostel is at Evolve @ Ara Damansara.",
+        "Hostel accommodation exists near the Main Campus; for Regional Centres, please contact the respective centre for accommodation details.",
+        "The Main Campus in Kelana Jaya has nearby hostel accommodation at Evolve @ Ara Damansara. Regional Centre students should contact their centre directly."
+      ]
+    },
+    {
+      "tag": "public_transport_access",
+      "patterns": [
+        "how do i get to unitar by public transport",
+        "is unitar accessible by lrt",
+        "bus stops near unitar main campus",
+        "how to reach unitar campus",
+        "public transport to kelana jaya campus",
+        "is there an lrt station near unitar"
+      ],
+      "responses": [
+        "There are buses and light rail (LRT) stops within short walking distance from the Main Campus in Kelana Jaya.",
+        "The Main Campus is easily accessible by public transport, with bus and LRT stops nearby.",
+        "You can reach the Kelana Jaya Main Campus by bus or LRT, as several stops are within walking distance."
+      ]
+    },
+    {
+      "tag": "financial_aid",
+      "patterns": [
+        "does unitar offer financial aid",
+        "what scholarships does unitar have",
+        "is there a scholarship for unitar students",
+        "unitar zakat support",
+        "how can i get financial assistance at unitar",
+        "unitar bursary options",
+        "does unitar have a zero fee bursary",
+        "what types of scholarships are available",
+        "does unitar offer sports scholarship"
+      ],
+      "responses": [
+        "Yes, UNITAR is supported by Zakat and offers financial aid such as the I-Future Scholarship (up to 100%), Sports Scholarship, Talent Scholarship, Leadership Scholarship, and Zero-Fee Bursary.",
+        "UNITAR provides several financial aid options including Zakat support, the I-Future Scholarship, and various bursaries and scholarships.",
+        "Financial aid at UNITAR includes Zakat assistance and scholarships like I-Future, Sports, Talent, and Leadership Scholarships."
+      ]
+    },
+    {
+      "tag": "entry_requirements_alternative",
+      "patterns": [
+        "i only have 1 credit in spm what can i do",
+        "i don't have enough spm credits can i still apply",
+        "what if i have less than 3 credits in spm",
+        "low spm results can i still study at unitar",
+        "alternative entry requirements unitar",
+        "can i apply with few spm credits"
+      ],
+      "responses": [
+        "If you have fewer than 3 credits in SPM, you can start with UNITAR's certificate programmes (terms and conditions apply).",
+        "Students with limited SPM credits can begin their studies through a certificate programme pathway at UNITAR.",
+        "UNITAR offers certificate programmes as an entry pathway for students with fewer than 3 SPM credits."
+      ]
+    },
+    {
+      "tag": "disability_support",
+      "patterns": [
+        "does unitar support oku students",
+        "is unitar disability friendly",
+        "what facilities does unitar have for disabled students",
+        "oku accessibility at unitar",
+        "does unitar accommodate students with disabilities",
+        "who do i contact about oku support"
+      ],
+      "responses": [
+        "Yes, UNITAR welcomes all students. For more on OKU accessibility, please email enquiries@unitar.my.",
+        "UNITAR supports OKU students; reach out to enquiries@unitar.my for details on accessibility and facilities.",
+        "UNITAR is inclusive of OKU students - contact enquiries@unitar.my to find out more about the support available."
+      ]
+    },
+    {
+      "tag": "industry_partners",
+      "patterns": [
+        "who are unitar's industry partners",
+        "does unitar have industry connections",
+        "what companies partner with unitar",
+        "unitar mnc partnerships",
+        "does unitar collaborate with companies",
+        "industry exposure at unitar"
+      ],
+      "responses": [
+        "UNITAR has industry partnerships with over 120 MNCs and GLCs across various industries.",
+        "UNITAR collaborates with more than 120 multinational and government-linked companies to offer students industry exposure.",
+        "With partnerships spanning over 120 MNCs and GLCs, UNITAR works to give students strong industry exposure."
+      ]
+    },
+    {
+      "tag": "course_syllabus",
+      "patterns": [
+        "where can i find the course syllabus",
+        "how do i access my syllabus",
+        "syllabus location on portal",
+        "where is the class syllabus posted",
+        "how to view course syllabus",
+        "syllabus for my subject",
+        "download course syllabus",
+        "where do i get the module outline"
+      ],
+      "responses": [
+        "The course syllabus can be found on the course page in the student portal.",
+        "You can view your syllabus by opening the relevant course page on the portal.",
+        "Course syllabi are posted on each course's page within the student portal."
+      ]
+    },
+    {
+      "tag": "academic_advising",
+      "patterns": [
+        "how do i contact academic advising",
+        "who is my academic advisor",
+        "how to reach an academic advisor",
+        "academic advising email",
+        "academic advising phone number",
+        "how do i book an appointment with my advisor",
+        "need help from academic advising",
+        "how do i speak to an advisor about my courses"
+      ],
+      "responses": [
+        "You can contact academic advising via email at advising@university.edu or by calling (123) 456-7890.",
+        "Academic advising can be reached by email or phone; contact details are listed on the Student Services page.",
+        "Reach out to academic advising at advising@university.edu or call (123) 456-7890 for guidance."
+      ]
+    },
+    {
+      "tag": "health_center",
+      "patterns": [
+        "where is the student health center",
+        "student health center location",
+        "where can i get medical help on campus",
+        "campus clinic location",
+        "where is the health clinic",
+        "how do i visit the student health center",
+        "is there a doctor on campus"
+      ],
+      "responses": [
+        "The student health center is located in Building A, Room 101.",
+        "You can find the student health center in Building A, Room 101.",
+        "For medical assistance on campus, visit the student health center at Building A, Room 101."
+      ]
+    },
+    {
+      "tag": "student_complaint",
+      "patterns": [
+        "what should i do if i have a complaint",
+        "how do i file a complaint",
+        "where can i submit a complaint",
+        "how to report an issue with the university",
+        "student complaint process",
+        "who do i contact for a complaint",
+        "complaint form location",
+        "how do i escalate a problem to student affairs"
+      ],
+      "responses": [
+        "If you have a complaint, please contact the student affairs office or submit a complaint form on the university website.",
+        "Complaints can be directed to the student affairs office or filed using the complaint form on the university site.",
+        "You can raise a complaint with the student affairs office, or submit it via the online complaint form."
+      ]
+    },
+    {
+      "tag": "tutoring_services",
+      "patterns": [
+        "are there any tutoring services available",
+        "how do i get a tutor",
+        "how to book a tutoring session",
+        "does the university offer tutoring",
+        "where is the learning center",
+        "how to schedule a tutoring appointment",
+        "free tutoring for students",
+        "can i get help from a tutor for a hard subject"
+      ],
+      "responses": [
+        "Yes, tutoring services are available in the Learning Center, and you can schedule an appointment online.",
+        "The Learning Center offers tutoring services; appointments can be booked online.",
+        "You can access tutoring through the Learning Center by scheduling an appointment online."
+      ]
+    },
+    {
+      "tag": "academic_integrity",
+      "patterns": [
+        "what is the policy on academic integrity",
+        "where can i read the academic integrity policy",
+        "academic dishonesty rules",
+        "plagiarism policy at the university",
+        "student handbook academic integrity section",
+        "what counts as academic misconduct",
+        "rules against cheating on exams"
+      ],
+      "responses": [
+        "The academic integrity policy can be found in the student handbook available on the university website.",
+        "You can review the full academic integrity policy in the student handbook on the university's website.",
+        "Academic integrity guidelines, including rules on plagiarism and misconduct, are detailed in the student handbook."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm not sure I understand. Could you rephrase your question?",
+        "Sorry, I didn't quite get that. You can ask me about exams, fees, timetable, library, hostel, IT support, or grades.",
+        "I'm still learning! Try asking about a specific portal topic like fees, exams, or login issues."
+      ]
+    }
+  ]
+}
